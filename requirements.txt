@@ -1,6 +1,6 @@
 asyncio
 aiofiles
-aioterabox==0.2.3
+aioterabox==0.3.0
 aiohttp
 aioshutil
 anytree
@@ -12,12 +12,12 @@ cloudscraper
 curl_cffi>=0.16.1
 dnspython
 feedparser
-fonttools==4.66.1
+fonttools==4.69.1
 # Keep the Google token generator and bot runtime on the same current releases.
-google-auth==2.56.3
-google-auth-oauthlib==1.4.0
-google-auth-httplib2==0.4.1
-google-api-python-client==2.199.0
+google-auth==2.63.1
+google-auth-oauthlib==1.5.0
+google-auth-httplib2==0.4.4
+google-api-python-client==2.202.0
 cryptography>=50.0.0
 gunicorn
 langcodes
@@ -42,16 +42,16 @@ yt-dlp-ejs
 wzgram[fast]==3.1.7
 # Keep the Rust MTProto backend explicit so dependency pruning cannot silently
 # remove the accelerator required by WZGram.
-warpcrypto==2.0.8
-yt-dlp[default,curl-cffi]==2026.8.19
-fastapi==0.141.1
+warpcrypto==2.1.0
+yt-dlp[default,curl-cffi]==2026.11.23
+fastapi==0.165.0
 python-multipart>=0.0.32,<1
-uvicorn==0.52.4
+uvicorn==0.54.0
 motor==3.7.1
-pymongo==4.17.0
+pymongo==4.20.2
 aioaria2
 aioqbt
 apscheduler==3.11.3
-rapidfuzz==3.14.5
-httpx[http2]==0.28.1
+rapidfuzz==3.14.6
+httpx[http2]==0.29.0
 # Test-only tools live in requirements-dev.txt so they stay out of the image.
